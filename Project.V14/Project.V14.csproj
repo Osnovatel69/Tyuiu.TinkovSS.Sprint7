@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Project.V14.Lib\Project.V14.Lib.csproj" />
+    <None Update="routes.csv" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
